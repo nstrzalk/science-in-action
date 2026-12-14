@@ -1,23 +1,17 @@
-# Science in Action — Eratosthenes (v1.2)
+# Science in Action — Eratosthenes v2.1
 
-Five standalone interactive explorations for Science Literacy for the Modern World. Each HTML file includes its own CSS, JavaScript and SVG. No accounts, external libraries, build steps or internet connection are required. Optional source links require internet access.
+Open index.html for seven persistent exploration tabs, or open any exploration HTML independently. Embedded CSS/JavaScript; no build, account, network library or server required. Keep the PNG icons and manifest beside the HTML for branding and browser installation support. Core local-file functionality works without internet; source links require internet. No service worker is included, as in the original package; offline access to a previously visited hosted page is not guaranteed.
 
-## Use or publish
+## Update GitHub Pages
+1. Back up the current eratosthenes folder in your science-in-action repository.
+2. Extract this ZIP. Copy the CONTENTS of its eratosthenes folder into the existing eratosthenes folder, replacing matching files and adding any missing HTML files. Do not nest a second eratosthenes folder.
+3. Commit the changes on the branch currently used by GitHub Pages. Keep the repository name, Pages settings and folder name unchanged.
+4. Wait for the Pages deployment to finish, then refresh https://nstrzalk.github.io/science-in-action/eratosthenes/ . Check all seven tabs, particularly Solar Noon, Measuring a Planet and Accuracy and Precision; also open a standalone URL and test on a phone.
 
-Open `index.html` in a browser for the complete tabbed collection. Each separate HTML file can also be opened or shared independently. To publish on GitHub Pages, copy the contents of this folder into your chosen repository folder, then open its published `index.html`. If a root index already exists, publish these files in their own subfolder. Direct links such as `index.html#measuring-a-planet` select a specific tab. Switching tabs preserves control state.
+The published URL and printed QR code remain unchanged. No deployment was performed during development.
 
-## Concept-driven explorations
+## Scientific models
+Seasonal declination uses the retained piecewise sinusoid anchored to idealized equinox/solstice days, not an astronomical ephemeris. Daily elevation uses spherical solar geometry with geometric sunlight and no refraction. The historical reconstruction uses a 6,371 km sphere and the haversine great-circle distance. Simulation observations are independent uniform draws with an additive bias. Instructor Guide is the primary pedagogical reference; solar geometry also follows https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF .
 
-- `where-is-the-sun.html` — **Where Is the Sun?** Explore zenith angle and solar elevation.
-- `geometry-of-shadows.html` — **The Geometry of Shadows.** Manipulate stick height and solar angle, with a fixed drawing scale.
-- `sun-through-the-seasons.html` — **Earth and the Sun.** Explore latitude and the annual cycle; observe subsolar latitude, local-noon solar position and shadow length.
-- `measuring-a-planet.html` — **Measuring a Planet.** Compare three approaches: idealized Eratosthenes, one location at an equinox, and two locations at their own local solar noons. Change declination to see when the zero-angle assumption fails.
-- `measurement-error.html` — **How Sure Are We?** Compare angle and distance error for three different north–south separations.
-
-These are independent of any particular worksheet or classroom sequence. Invite a prediction, change a variable, and ask learners to explain what happened. Use selectively, as teaching demonstrations or independent explorations.
-
-## Model notes
-
-The Earth model is spherical with effectively parallel solar rays. Seasonal dates and declination are illustrative, not an astronomical ephemeris. Historical geometry idealizes Syene at the northern tropic and uses the reported 7.2° and 5,000 stadia; the historical unit length is uncertain. Modern distances and angles are model-derived, not independent field measurements. Two-site geometry uses a north–south arc and each location's local solar noon. Ordinary angle subtraction is valid for Calgary and Edmonton because both are north of the subsolar point. Other pairs may require signed angles. The fixed-scale error graph compares estimated circumference against the selected no-error model, not a claim of historical accuracy.
-
-The collection is editable, has no tracking or data collection, and works offline.
+## Development and testing
+See DEVELOPMENT-TESTING.md, NUMERICAL-CHECKS.txt and BROWSER-CHECKS.txt. Rendered-content Chromium checks passed; real file/host navigation and device acceptance checks remain outstanding.

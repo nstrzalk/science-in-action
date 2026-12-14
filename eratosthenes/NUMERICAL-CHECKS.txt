@@ -1,0 +1,10 @@
+v2.1 independent calculations (spherical, idealized models)
+atan(12.6/100) = 7.1814237 degrees; 100*tan(7.2 degrees) = 12.6329 cm
+Calgary local-noon zenith at June/equinox/December: 27.61/51.05/74.49 deg
+Edmonton is 0.62 deg farther east, 0.62*4 = 2.48 min = 148.8 seconds earlier
+5,000*360/7.2 = 250,000 stadia; illustrative 800*360/7.2 = 40,000 km
+5,672*360/51.05 = 39,998.4329 km
+278*360/2.5 = 40,032 km; 278*360/2.4 = 41,700 km
+Historical reconstruction: meridional distance 792.819827 km, great-circle distance 845.633133 km; angle 7.13 deg corrected, 7.48 deg assuming zero at Syene.
+Reference 40,030.173592 km. Both corrected 40,030 km; angular only 38,157 km; distance only 42,697 km; both 40,699 km.
+Fixed percentage scale: across permitted shared error ranges (-1..1 degrees, -50..50 km), largest positive change is +96.6427% and largest negative change is -41.4183% (Calgary–Edmonton).

@@ -1,0 +1,124 @@
+accuracy-and-precision.html spread min finite SVG
+accuracy-and-precision.html spread max finite SVG
+accuracy-and-precision.html bias min finite SVG
+accuracy-and-precision.html bias max finite SVG
+accuracy-and-precision.html count min finite SVG
+accuracy-and-precision.html count max finite SVG
+Sample expansion preserves previous observations
+Reduced and restored sample preserves observations
+Zero variation, fixed bias
+Bias survives 100 repetitions
+accuracy-and-precision.html 1280px no page overflow
+accuracy-and-precision.html 768px no page overflow
+accuracy-and-precision.html 390px no page overflow
+geometry-of-shadows.html s min finite SVG
+geometry-of-shadows.html s max finite SVG
+geometry-of-shadows.html z min finite SVG
+geometry-of-shadows.html z max finite SVG
+geometry-of-shadows.html h min finite SVG
+geometry-of-shadows.html h max finite SVG
+Inverse tangent worked example
+Forward tangent worked example
+Shadow geometry maximum fits drawing
+geometry-of-shadows.html 1280px no page overflow
+geometry-of-shadows.html 768px no page overflow
+geometry-of-shadows.html 390px no page overflow
+measurement-error.html err min finite SVG
+measurement-error.html err max finite SVG
+measurement-error.html dist min finite SVG
+measurement-error.html dist max finite SVG
+measurement-error.html cal-error min finite SVG
+measurement-error.html cal-error max finite SVG
+measurement-error.html ed-error min finite SVG
+measurement-error.html ed-error max finite SVG
+Calgary −0.1° → 41,700 km
+Narrow expands for extreme marker
+Explicit fixed-scale zoom
+Equal individual angle errors cancel
+measurement-error.html 1280px no page overflow
+measurement-error.html 768px no page overflow
+measurement-error.html 390px no page overflow
+measuring-a-planet.html dec min finite SVG
+measuring-a-planet.html dec max finite SVG
+Alberta circumference
+Alberta cancellation in winter
+Equinox circumference
+Single-site correction
+Historical reconstruction ['40,030 km', '38,157 km', '42,697 km', '40,699 km']
+measuring-a-planet.html 1280px no page overflow
+measuring-a-planet.html 768px no page overflow
+measuring-a-planet.html 390px no page overflow
+sun-through-the-seasons.html lat min finite SVG
+sun-through-the-seasons.html lat max finite SVG
+sun-through-the-seasons.html day min finite SVG
+sun-through-the-seasons.html day max finite SVG
+Calgary June zenith
+Calgary December zenith
+Polar night
+Equator overhead
+sun-through-the-seasons.html 1280px no page overflow
+sun-through-the-seasons.html 768px no page overflow
+sun-through-the-seasons.html 390px no page overflow
+when-is-solar-noon.html time min finite SVG
+when-is-solar-noon.html time max finite SVG
+when-is-solar-noon.html day min finite SVG
+when-is-solar-noon.html day max finite SVG
+Edmonton noon preset
+Shared Calgary noon gives Edmonton 12:02:29
+Night shadow suppressed
+Long shadow clipped
+when-is-solar-noon.html 1280px no page overflow
+when-is-solar-noon.html 768px no page overflow
+when-is-solar-noon.html 390px no page overflow
+where-is-the-sun.html z min finite SVG
+where-is-the-sun.html z max finite SVG
+Sun overhead 0/90
+Sun horizon
+where-is-the-sun.html 1280px no page overflow
+where-is-the-sun.html 768px no page overflow
+where-is-the-sun.html 390px no page overflow
+Index tab 1 visible at 1280px
+Index tab 1 content height at 1280px (602/589)
+Index tab 2 visible at 1280px
+Index tab 2 content height at 1280px (989/976)
+Index tab 3 visible at 1280px
+Index tab 3 content height at 1280px (1412/1399)
+Index tab 4 visible at 1280px
+Index tab 4 content height at 1280px (1419/1407)
+Index tab 5 visible at 1280px
+Index tab 5 content height at 1280px (1861/1849)
+Index tab 6 visible at 1280px
+Index tab 6 content height at 1280px (1427/1414)
+Index tab 7 visible at 1280px
+Index tab 7 content height at 1280px (675/662)
+Index tab 1 visible at 768px
+Index tab 1 content height at 768px (1090/1077)
+Index tab 2 visible at 768px
+Index tab 2 content height at 768px (1284/1272)
+Index tab 3 visible at 768px
+Index tab 3 content height at 768px (1737/1724)
+Index tab 4 visible at 768px
+Index tab 4 content height at 768px (1941/1929)
+Index tab 5 visible at 768px
+Index tab 5 content height at 768px (2783/2770)
+Index tab 6 visible at 768px
+Index tab 6 content height at 768px (1809/1796)
+Index tab 7 visible at 768px
+Index tab 7 content height at 768px (1293/1281)
+Index tab 1 visible at 390px
+Index tab 1 content height at 390px (929/917)
+Index tab 2 visible at 390px
+Index tab 2 content height at 390px (1340/1327)
+Index tab 3 visible at 390px
+Index tab 3 content height at 390px (1559/1546)
+Index tab 4 visible at 390px
+Index tab 4 content height at 390px (1695/1683)
+Index tab 5 visible at 390px
+Index tab 5 content height at 390px (2548/2536)
+Index tab 6 visible at 390px
+Index tab 6 content height at 390px (1600/1587)
+Index tab 7 visible at 390px
+Index tab 7 content height at 390px (1262/1249)
+Tab state preserved
+No uncaught page JS errors: []
+TOTAL 123
